@@ -1,0 +1,196 @@
+main:
+  - name: 잡담
+    identifier: chit-chat
+    weight: 100
+    url: /b/chit-chat/
+    params:
+      header: 기타 잡담
+      description: 기타 잡담
+      icon:
+        vendor: font-awesome-solid
+        name: message
+  - name: 음악
+    parent: chit-chat
+    identifier: music
+    weight: 101
+    url: /b/chit-chat/music/
+    params:
+      header: 음악 이야기
+      description: 음악 이야기
+      icon:
+        vendor: font-awesome-solid
+        name: music
+  - name: 게임
+    identifier: game
+    weight: 200
+    url: /b/game/
+    params:
+      header: 게임 이야기
+      description: 게임 이야기
+      columns: 2
+      icon:
+        vendor: font-awesome-solid
+        name: gamepad
+  - name: 마인크래프트
+    parent: game
+    identifier: minecraft
+    weight: 201
+    url: /b/game/minecraft/
+    params:
+      header: 마인크래프트 이야기
+      description: 마인크래프트 이야기
+      icon:
+        vendor: custom
+        name: minecraft
+  - name: '명일방주: 엔드필드'
+    parent: game
+    identifier: endfield
+    weight: 202
+    url: /b/game/endfield/
+    params:
+      header: '명일방주: 엔드필드 이야기'
+      description: '명일방주: 엔드필드 이야기'
+      icon:
+        vendor: custom
+        name: endfield
+  - name: 명조
+    parent: game
+    identifier: wuthering-waves
+    weight: 203
+    url: /b/game/wuthering-waves/
+    pre: '<div class="dropdown-item-icon d-flex align-items-center bg-body-secondary bg-gradient rounded me-2 p-2"><img class="hb-header-menu-icon-image-sub" src="/icons/custom-png/wuthering-waves-sub.png"></div>'
+    # pre: '<img class="hb-header-menu-icon-image me-1" src="/icons/custom-png/wuthering-waves.png">'
+    params:
+      header: 명조 이야기
+      description: 명조 이야기
+  - name: 블루 아카이브
+    parent: game
+    identifier: blue-archive
+    weight: 204
+    url: /b/game/blue-archive/
+    params:
+      header: 블루 아카이브 이야기
+      description: 블루 아카이브 이야기
+      icon:
+        vendor: custom
+        name: blue-archive
+  - name: 기타
+    parent: game
+    identifier: game-misc
+    weight: 205
+    url: /b/game/misc/
+    params:
+      header: 기타 게임 이야기
+      description: 기타 게임 이야기
+      icon:
+        vendor: font-awesome-solid
+        name: gamepad
+  - parent: game
+    weight: 207
+    params:
+      divider: true
+  - name: 더 디비전
+    parent: game
+    identifier: the-division
+    weight: 208
+    url: /b/game/the-division/
+    params:
+      header: 더 디비전 시리즈 이야기
+      description: 더 디비전 시리즈 이야기
+      icon:
+        vendor: custom
+        name: division
+        color: FF9800
+  - name: separator-main
+    weight: 300
+    identifier: separator-main
+    params:
+      divider: true
+  - name: PIVOX
+    identifier: pivox
+    weight: 400
+    url: /d/
+    params:
+      header: 각종 강좌 및 팁
+      description: 각종 강좌 및 팁
+      columns: 2
+      icon:
+        vendor: font-awesome-solid
+        name: lightbulb
+  - name: 개발
+    parent: pivox
+    identifier: pivox-development
+    weight: 401
+    url: /d/development/
+    params:
+      header: 개발 및 프로그래밍 관련 강좌 및 팁
+      description: 개발 및 프로그래밍 관련 강좌 및 팁
+      icon:
+        vendor: bootstrap
+        name: keyboard-fill
+  - name: 게임
+    parent: pivox
+    identifier: pivox-game
+    weight: 402
+    url: /d/game/
+    params:
+      header: 게임 관련 강좌 및 팁
+      description: 게임 관련 강좌 및 팁
+      icon:
+        vendor: mdi
+        name: gamepad
+  - name: 데스크톱
+    parent: pivox
+    identifier: pivox-desktop
+    weight: 403
+    url: /d/desktop/
+    params:
+      header: 데스크톱 관련 강좌 및 팁
+      description: 데스크톱 관련 강좌 및 팁
+      icon:
+        vendor: font-awesome-solid
+        name: computer
+  - name: 모바일
+    parent: pivox
+    identifier: pivox-mobile
+    weight: 404
+    url: /d/mobile/
+    params:
+      header: 모바일 관련 강좌 및 팁
+      description: 모바일 관련 강좌 및 팁
+      icon:
+        vendor: bootstrap
+        name: phone-fill
+  - name: 서버
+    parent: pivox
+    identifier: pivox-server
+    weight: 405
+    url: /d/server/
+    params:
+      header: 서버 관련 강좌 및 팁
+      description: 서버 관련 강좌 및 팁
+      icon:
+        vendor: font-awesome-solid
+        name: server
+  - name: 웹
+    parent: pivox
+    identifier: pivox-web
+    weight: 406
+    url: /d/web/
+    params:
+      header: 웹 관련 강좌 및 팁
+      description: 웹 관련 강좌 및 팁
+      icon:
+        vendor: font-awesome-solid
+        name: globe
+  - name: 기타
+    parent: pivox
+    identifier: pivox-misc
+    weight: 407
+    url: /d/misc/
+    params:
+      header: 기타 강좌 및 팁
+      description: 기타 강좌 및 팁
+      icon:
+        vendor: lucide
+        name: notebook-text
