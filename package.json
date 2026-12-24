@@ -13,7 +13,7 @@
     "update": "pnpm dlx npm-check-updates --cooldown 7d --workspaces",
     "upgrade": "pnpm dlx npm-check-updates --cooldown 7d --workspaces -u && pnpm install"
   },
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.30.1",
   "engines": {
     "npm": "Use pnpm instead of npm."
   }
