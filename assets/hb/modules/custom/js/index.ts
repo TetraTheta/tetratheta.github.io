@@ -13,6 +13,8 @@ window.addEventListener('beforeunload', function () {
   sessionStorage.setItem('scrollUrl', location.href);
 });
 // Add title to footnote link
+// Replaced by littlefoot
+/*
 document.addEventListener('DOMContentLoaded', function () {
   const tempTextArea = document.createElement('textarea');
   const fnRefs = document.querySelectorAll('.footnote-ref');
@@ -29,6 +31,7 @@ document.addEventListener('DOMContentLoaded', function () {
     ref.setAttribute('title', fnContent);
   });
 });
+*/
 // Remove 'disabled' property from '<input type=checkbox>' and prevent toggle
 document.addEventListener('DOMContentLoaded', function () {
   const checkboxes = document.getElementsByClassName('hb-blog-post-content')[0].getElementsByTagName('input');
